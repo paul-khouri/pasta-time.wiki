@@ -17,5 +17,7 @@ Welcome to the pasta-time wiki!
 
 ![Entity relationship diagram](https://github.com/paul-khouri/pasta-time/blob/main/planning/Pasteria_Database_Plan.png)
 
+___
+
 ## [Front end planning boards](https://github.com/users/paul-khouri/projects/11)
 
